@@ -1,0 +1,12 @@
+﻿Date date = new Date();
+System.Console.Write("Введите День: ");
+int a = Convert.ToInt32(Console.ReadLine());
+System.Console.Write("Введите Месяц: ");
+int b = Convert.ToInt32(Console.ReadLine());
+System.Console.Write("Введите Год: ");
+int c = Convert.ToInt32(Console.ReadLine());
+date.SetDate(a, b, c);
+System.Console.WriteLine("Сегодняшный день по вашему вводу: " + date.GetDay());
+System.Console.WriteLine("Сегодняшный месяц по вашему вводу: " + date.GetMonth());
+System.Console.WriteLine("Сегодняшный год по вашему вводу: " + date.GetYear());
+System.Console.WriteLine("Общее сегодняшнее число по вашему вводу в формате DD/MM/YYYY: " + date.ToString());
